@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Pengingat Tugas</string>
+    <string name="tambah">+ Tambah Tugas</string>
+    <string name="kosong">Belum ada tugas.\nKetuk "+ Tambah Tugas" untuk membuat pengingat.</string>
+    <string name="hapus">Hapus</string>
+    <string name="judul_tugas">Nama tugas</string>
+    <string name="tugas_baru">Tugas baru</string>
+    <string name="lanjut">Lanjut</string>
+    <string name="batal">Batal</string>
+    <string name="channel_name">Pengingat tugas</string>
+    <string name="channel_desc">Notifikasi saat waktu tugas tiba</string>
+    <string name="notif_title">Waktunya tugas</string>
+    <string name="notif_title_late">Tugas terlewat</string>
+    <string name="tersimpan">Pengingat disimpan</string>
+    <string name="waktu_lewat">Pilih waktu yang belum lewat</string>
+</resources>
